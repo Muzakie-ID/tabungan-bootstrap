@@ -1,0 +1,32 @@
+/* 1. Import Font Modern (Misal: Inter dari Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/* 2. Terapkan Font ke seluruh website */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Kita gunakan warna latar yang sedikit lebih halus dari bg-light */
+    background-color: #f8f9fa; 
+}
+
+/* 3. MODERNISASI KARTU: Ini adalah efek utama */
+/* Kita akan modifikasi langsung kelas .card bawaan Bootstrap */
+.card {
+    /* Buat sudut lebih bulat/modern */
+    border-radius: 12px !important; 
+    /* Kita akan pakai shadow-sm dari HTML, tapi kita perkuat di sini */
+}
+
+/* 4. Perkuat efek shadow-sm (bayangan) */
+.shadow-sm {
+    /* box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important; <-- Bawaan */
+    /* Kita ganti jadi lebih tebal dan menyebar */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* 5. Perhalus Progress Bar */
+.progress {
+    border-radius: 10px;
+}
+.progress-bar {
+    border-radius: 10px;
+}
